@@ -1,0 +1,9 @@
+T41-Main+RF-board-V012
+* Replaced TX input capacitors with 0R resistors.
+* Replaced phasing op-amp output capacitors with 0R resistors.
+* Marked the DC offset circuit on TR1 as DNP.
+* Replaced 3-output Si5351 with 8-output chip.
+* Added auto-cal switch back in -- needed for calibration.
+* Avoid the need for the Teensy audio hat by implementing it on the main board.
+TODO:
+* Use SMPS.
