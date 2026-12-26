@@ -21067,7 +21067,7 @@
 		)
 		(uuid "5b2c782e-e584-40e0-b19f-8757475db2a0")
 	)
-	(text "Vout = 0.8 V x (1 + R1/4.87k):  25.5k gives 4.99 V,  15.4k gives 3.33 V.\nAll divider and S-CONF resistors: 1%.  Soft-start: 5 ms (470 nF).\nNo spread spectrum: it would smear the harmonics into the bands.\nLoad plan: 4 x 0.7 A = 2.8 A on +5V and on +3V3. Limit is 3 A per rail.\nSupply 15 V maximum (converters: 17 V operating, 18 V absolute)."
+	(text "Vout = 0.8 V x (1 + R1/4.87k):  25.5k gives 4.99 V,  15.4k gives 3.33 V.\nAll divider and S-CONF resistors: 1%.  Soft-start: 11 ms (1 uF).\nNo spread spectrum: it would smear the harmonics into the bands.\nLoad plan: 4 x 0.7 A = 2.8 A on +5V and on +3V3. Limit is 3 A per rail.\nSupply 15 V maximum (converters: 17 V operating, 18 V absolute)."
 		(exclude_from_sim yes)
 		(at 185.166 163.322 0)
 		(effects
@@ -21297,7 +21297,7 @@
 		)
 		(uuid "e5e064e8-b689-4236-80f0-c23fba90282f")
 	)
-	(text "CAL = 1 -> RFC to TX RF Out\nCAL = 0 -> RFC to RX_in\n\nR67 and R68 provide a 50 Ohm load to U7 when in CAL \nmode & attenuate the signal fed back to input by ~33dB.\nRF2 is grounded when CAL = 1; J9 is floating on the\nother side when CAL = 0."
+	(text "CAL = 1 -> RFC to TX RF Out\nCAL = 0 -> RFC to RX_in\n\nR67 and R68 provide a 50 Ohm load to U7 when in CAL \nmode & attenuate the signal fed back to input by ~32dB.\nRF2 is grounded when CAL = 1; J9 is floating on the\nother side when CAL = 0."
 		(exclude_from_sim no)
 		(at 210.566 509.016 0)
 		(effects
@@ -42846,7 +42846,7 @@
 				)
 				(uuid "4d859352-09e0-4023-b2b0-63f2098ce9a2")
 			)
-			(table_cell "Key up 2.1 V. Key down 6.7 V"
+			(table_cell "Key up 2.2 V. Key down 6.8 V"
 				(exclude_from_sim no)
 				(at 691 153 0)
 				(size 75 4.4)
@@ -49255,7 +49255,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22uF 25V"
 			(at 235.204 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49266,7 +49266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 232.41 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -49299,7 +49299,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM219R61C226ME1K"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 232.41 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -49310,7 +49310,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-9952-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 232.41 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -49321,7 +49321,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM219R61C226ME15L"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 232.41 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -49332,7 +49332,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 232.41 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -49808,7 +49808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 478.028 312.3621 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50285,7 +50285,7 @@
 				)
 			)
 		)
-		(property "Value" "49R9 0.1%"
+		(property "Value" "49.9R 0.1%"
 			(at 556.26 467.1639 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51393,7 +51393,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF"
 			(at 114.3 480.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51618,7 +51618,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF 50V"
+		(property "Value" "10nF C0G"
 			(at 550.291 323.7921 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52275,7 +52275,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 39.624 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52525,7 +52525,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22uF 25V"
 			(at 219.964 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52536,7 +52536,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -52569,7 +52569,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM219R61C226ME1K"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -52580,7 +52580,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-9952-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -52591,7 +52591,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM219R61C226ME15L"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -52602,7 +52602,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -52651,7 +52651,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 800.1 279.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53199,7 +53199,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 239.014 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54063,7 +54063,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 754.38 270.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54210,7 +54210,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 73.914 268.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54335,7 +54335,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 57.15 453.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54607,7 +54607,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 63.754 268.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54857,7 +54857,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 192.024 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55226,7 +55226,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 443.23 431.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55351,7 +55351,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 83.82 453.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55707,7 +55707,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 95.25 336.042 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55831,7 +55831,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 765.048 491.236 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56100,7 +56100,7 @@
 				)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "2.2k"
 			(at 68.58 478.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56403,7 +56403,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2k"
 			(at 604.012 504.1321 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56447,7 +56447,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-TNPW06032K20BEEA"
+		(property "Mouser Part Number" "667-ERA-3AEB202V"
 			(at 605.79 502.92 0)
 			(hide yes)
 			(show_name no)
@@ -56458,7 +56458,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "541-2012-1-ND"
+		(property "DigiKey Part Number" "P2.0KDBCT-ND"
 			(at 605.79 502.92 0)
 			(hide yes)
 			(show_name no)
@@ -56469,7 +56469,7 @@
 				)
 			)
 		)
-		(property "PN" "TNPW06032K20BEEA"
+		(property "PN" "ERA-3AEB202V"
 			(at 605.79 502.92 0)
 			(hide yes)
 			(show_name no)
@@ -56480,7 +56480,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C861295"
+		(property "LCSC" "C728588"
 			(at 605.79 502.92 0)
 			(hide yes)
 			(show_name no)
@@ -56529,7 +56529,7 @@
 				)
 			)
 		)
-		(property "Value" "49R9 0.1%"
+		(property "Value" "49.9R 0.1%"
 			(at 556.26 431.6039 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57320,7 +57320,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF C0G"
 			(at 69.85 307.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57386,7 +57386,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-C0603C103K5R"
+		(property "Mouser Part Number" "603-CC0603JR9BN103"
 			(at 68.58 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -57397,7 +57397,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "399-C0603C103K5RACTUCT-ND"
+		(property "DigiKey Part Number" "311-3960-1-ND"
 			(at 68.58 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -57408,7 +57408,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C103K5RACTU"
+		(property "PN" "CC0603JRNPO9BN103"
 			(at 68.58 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -57419,7 +57419,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C389113"
 			(at 68.58 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -57930,7 +57930,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 20.574 268.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58401,7 +58401,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 468.63 316.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58590,7 +58590,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RC0603FR-07470RL"
+		(property "Mouser Part Number" "667-ERA-3AEB471V"
 			(at 118.11 466.09 0)
 			(hide yes)
 			(show_name no)
@@ -58601,7 +58601,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "311-470HRCT-ND"
+		(property "DigiKey Part Number" "P470DBCT-ND"
 			(at 118.11 466.09 0)
 			(hide yes)
 			(show_name no)
@@ -58612,7 +58612,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07470RL"
+		(property "PN" "ERA-3AEB471V"
 			(at 118.11 466.09 0)
 			(hide yes)
 			(show_name no)
@@ -58623,7 +58623,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23179"
+		(property "LCSC" "C705857"
 			(at 118.11 466.09 0)
 			(hide yes)
 			(show_name no)
@@ -58895,7 +58895,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 234.95 322.072 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59020,7 +59020,7 @@
 				)
 			)
 		)
-		(property "Value" "49R9 0.1%"
+		(property "Value" "49.9R 0.1%"
 			(at 556.26 483.6739 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59221,7 +59221,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 223.52 316.992 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59345,7 +59345,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 587.121 278.0721 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59593,7 +59593,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 223.52 454.5909 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59717,7 +59717,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 351.8591 435.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60044,7 +60044,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 54.864 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60170,7 +60170,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 800.1 294.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60318,7 +60318,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2 0.1%"
+		(property "Value" "2k"
 			(at 621.03 478.5939 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60361,7 +60361,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-TNPW06032K20BEEA"
+		(property "Mouser Part Number" "667-ERA-3AEB202V"
 			(at 621.03 481.33 0)
 			(hide yes)
 			(show_name no)
@@ -60372,7 +60372,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "541-2012-1-ND"
+		(property "DigiKey Part Number" "P2.0KDBCT-ND"
 			(at 621.03 481.33 0)
 			(hide yes)
 			(show_name no)
@@ -60383,7 +60383,7 @@
 				)
 			)
 		)
-		(property "PN" "TNPW06032K20BEEA"
+		(property "PN" "ERA-3AEB202V"
 			(at 621.03 481.33 0)
 			(hide yes)
 			(show_name no)
@@ -60394,7 +60394,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C861295"
+		(property "LCSC" "C728588"
 			(at 621.03 481.33 0)
 			(hide yes)
 			(show_name no)
@@ -61394,7 +61394,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 613.41 309.6839 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61437,7 +61437,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 613.41 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -61448,7 +61448,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 613.41 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -61459,7 +61459,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 613.41 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -61470,7 +61470,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 613.41 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -62228,7 +62228,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 424.18 467.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62431,7 +62431,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 260.096 464.8891 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62633,7 +62633,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 579.374 541.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63163,7 +63163,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 192.024 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63602,7 +63602,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 82.55 438.15 0)
 			(hide yes)
 			(show_name no)
@@ -63646,7 +63646,7 @@
 				)
 			)
 		)
-		(property "PN" "BMC-Q1JY0500H"
+		(property "PN" "BLM18AG601SN1D"
 			(at 82.55 438.15 0)
 			(hide yes)
 			(show_name no)
@@ -63657,7 +63657,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-BMC-Q1JY0500H"
+		(property "Mouser Part Number" "81-BLM11A601S"
 			(at 82.55 438.15 0)
 			(hide yes)
 			(show_name no)
@@ -63668,7 +63668,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5257-1-ND"
+		(property "DigiKey Part Number" "490-1014-1-ND"
 			(at 82.55 438.15 0)
 			(hide yes)
 			(show_name no)
@@ -64121,7 +64121,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 590.931 326.3321 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64368,7 +64368,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 543.56 360.426 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64493,7 +64493,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10R"
 			(at 590.55 292.4146 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65534,7 +65534,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 739.394 250.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66414,7 +66414,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2 0.1%"
+		(property "Value" "2k"
 			(at 621.03 443.0339 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66457,7 +66457,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-TNPW06032K20BEEA"
+		(property "Mouser Part Number" "667-ERA-3AEB202V"
 			(at 621.03 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -66468,7 +66468,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "541-2012-1-ND"
+		(property "DigiKey Part Number" "P2.0KDBCT-ND"
 			(at 621.03 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -66479,7 +66479,7 @@
 				)
 			)
 		)
-		(property "PN" "TNPW06032K20BEEA"
+		(property "PN" "ERA-3AEB202V"
 			(at 621.03 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -66490,7 +66490,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C861295"
+		(property "LCSC" "C728588"
 			(at 621.03 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -67498,7 +67498,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 223.52 467.4291 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67622,7 +67622,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470n"
+		(property "Value" "1uF"
 			(at 98.044 164.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67666,7 +67666,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10B474KA8NNNC"
+		(property "Mouser Part Number" "80-C0603C105K3R"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -67677,7 +67677,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "1276-2083-1-ND"
+		(property "DigiKey Part Number" "399-C0603C105K3RACTUCT-ND"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -67688,7 +67688,7 @@
 				)
 			)
 		)
-		(property "PN" "CL10B474KA8NNNC"
+		(property "PN" "C0603C105K3RACTU"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -67699,7 +67699,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1623"
+		(property "LCSC" "C15849"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -67874,7 +67874,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 5%"
 			(at 543.5021 317.881 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68213,7 +68213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470n"
+		(property "Value" "1uF"
 			(at 98.044 214.884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68257,7 +68257,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10B474KA8NNNC"
+		(property "Mouser Part Number" "80-C0603C105K3R"
 			(at 95.25 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -68268,7 +68268,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "1276-2083-1-ND"
+		(property "DigiKey Part Number" "399-C0603C105K3RACTUCT-ND"
 			(at 95.25 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -68279,7 +68279,7 @@
 				)
 			)
 		)
-		(property "PN" "CL10B474KA8NNNC"
+		(property "PN" "C0603C105K3RACTU"
 			(at 95.25 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -68290,7 +68290,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1623"
+		(property "LCSC" "C15849"
 			(at 95.25 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -68416,7 +68416,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 277.114 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68541,7 +68541,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22uF"
+		(property "Value" "0.22uF C0G"
 			(at 551.18 457.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71001,7 +71001,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 404.114 513.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71125,7 +71125,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF C0G"
 			(at 69.85 325.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71191,7 +71191,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-C0603C103K5R"
+		(property "Mouser Part Number" "603-CC0603JR9BN103"
 			(at 68.58 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -71202,7 +71202,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "399-C0603C103K5RACTUCT-ND"
+		(property "DigiKey Part Number" "311-3960-1-ND"
 			(at 68.58 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -71213,7 +71213,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C103K5RACTU"
+		(property "PN" "CC0603JRNPO9BN103"
 			(at 68.58 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -71224,7 +71224,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C389113"
 			(at 68.58 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -71272,7 +71272,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 180.594 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71475,7 +71475,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 749.554 250.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71645,7 +71645,7 @@
 				)
 			)
 		)
-		(property "PN" "BMC-Q1JY0500H"
+		(property "PN" "BLM18AG601SN1D"
 			(at 520.7 351.79 90)
 			(hide yes)
 			(show_name no)
@@ -71667,7 +71667,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-BMC-Q1JY0500H"
+		(property "Mouser Part Number" "81-BLM11A601S"
 			(at 520.7 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -71678,7 +71678,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5257-1-ND"
+		(property "DigiKey Part Number" "490-1014-1-ND"
 			(at 520.7 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -71726,7 +71726,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "2.2k"
 			(at 269.24 387.1539 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73022,7 +73022,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 298.45 351.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73272,7 +73272,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF C0G"
 			(at 29.21 317.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73338,7 +73338,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-C0603C103K5R"
+		(property "Mouser Part Number" "603-CC0603JR9BN103"
 			(at 27.94 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -73349,7 +73349,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "399-C0603C103K5RACTUCT-ND"
+		(property "DigiKey Part Number" "311-3960-1-ND"
 			(at 27.94 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -73360,7 +73360,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C103K5RACTU"
+		(property "PN" "CC0603JRNPO9BN103"
 			(at 27.94 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -73371,7 +73371,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C389113"
 			(at 27.94 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -73745,7 +73745,7 @@
 				)
 			)
 		)
-		(property "Value" "1k2"
+		(property "Value" "10k"
 			(at 408.7439 516.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73788,7 +73788,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RC0603FR-071K2L"
+		(property "Mouser Part Number" "603-RC0603FR-0710KL"
 			(at 411.48 516.89 0)
 			(hide yes)
 			(show_name no)
@@ -73799,7 +73799,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "311-1.20KHRCT-ND"
+		(property "DigiKey Part Number" "311-10.0KHRCT-ND"
 			(at 411.48 516.89 0)
 			(hide yes)
 			(show_name no)
@@ -73810,7 +73810,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-071K2L"
+		(property "PN" "RC0603FR-0710KL"
 			(at 411.48 516.89 0)
 			(hide yes)
 			(show_name no)
@@ -73821,7 +73821,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22765"
+		(property "LCSC" "C25804"
 			(at 411.48 516.89 0)
 			(hide yes)
 			(show_name no)
@@ -73870,7 +73870,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2nF"
+		(property "Value" "2.2nF C0G"
 			(at 136.271 472.3821 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74376,7 +74376,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 504.19 439.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74879,7 +74879,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 570.484 366.014 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75005,7 +75005,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 568.96 514.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75209,7 +75209,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 613.41 246.1839 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75252,7 +75252,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 613.41 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -75263,7 +75263,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 613.41 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -75274,7 +75274,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 613.41 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -75285,7 +75285,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 613.41 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -75333,7 +75333,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 628.65 294.4439 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75376,7 +75376,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 628.65 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -75387,7 +75387,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 628.65 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -75398,7 +75398,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 628.65 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -75409,7 +75409,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 628.65 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -75458,7 +75458,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 626.11 515.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76251,7 +76251,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "22uF 25V"
 			(at 120.904 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76262,7 +76262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 118.11 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -76295,7 +76295,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM21BR61E106KA3L"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 118.11 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -76306,7 +76306,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5523-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 118.11 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -76317,7 +76317,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM21BR61E106KA73L"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 118.11 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -76328,7 +76328,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C12891"
 			(at 118.11 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -76502,7 +76502,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "2k"
 			(at 218.44 492.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76546,7 +76546,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C861295"
+		(property "LCSC" "C728588"
 			(at 215.9 491.49 0)
 			(hide yes)
 			(show_name no)
@@ -76557,7 +76557,7 @@
 				)
 			)
 		)
-		(property "PN" "TNPW06032K20BEEA"
+		(property "PN" "ERA-3AEB202V"
 			(at 215.9 491.49 0)
 			(hide yes)
 			(show_name no)
@@ -76568,7 +76568,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "71-TNPW06032K20BEEA"
+		(property "Mouser Part Number" "667-ERA-3AEB202V"
 			(at 215.9 491.49 0)
 			(hide yes)
 			(show_name no)
@@ -76579,7 +76579,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "541-2012-1-ND"
+		(property "DigiKey Part Number" "P2.0KDBCT-ND"
 			(at 215.9 491.49 0)
 			(hide yes)
 			(show_name no)
@@ -76704,7 +76704,7 @@
 				)
 			)
 		)
-		(property "Value" "33"
+		(property "Value" "47R"
 			(at 289.56 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76747,7 +76747,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF33R0V"
+		(property "Mouser Part Number" "603-RC0603FR-0747RL"
 			(at 289.56 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -76758,7 +76758,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P33.0HCT-ND"
+		(property "DigiKey Part Number" "311-47.0HRCT-ND"
 			(at 289.56 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -76769,7 +76769,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF33R0V"
+		(property "PN" "RC0603FR-0747RL"
 			(at 289.56 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -76780,7 +76780,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23140"
+		(property "LCSC" "C23182"
 			(at 289.56 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -77324,7 +77324,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 66.04 453.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77704,7 +77704,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 39.624 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78055,7 +78055,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 526.034 370.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78258,7 +78258,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "10R"
 			(at 87.63 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78817,7 +78817,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u 50V"
+		(property "Value" "22uF 25V"
 			(at 188.214 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78828,7 +78828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 185.42 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -78861,7 +78861,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-CC0805JKX79BB105"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 185.42 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -78872,7 +78872,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "311-3498-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 185.42 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -78883,7 +78883,7 @@
 				)
 			)
 		)
-		(property "PN" "CC0805JKX7R9BB105"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 185.42 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -78894,7 +78894,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C28323"
+		(property "LCSC" "C12891"
 			(at 185.42 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -79019,7 +79019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 143.764 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79579,7 +79579,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 144.78 471.1009 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80980,7 +80980,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 536.194 541.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81544,7 +81544,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 773.43 295.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81939,7 +81939,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 775.97 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82086,7 +82086,7 @@
 				)
 			)
 		)
-		(property "Value" "1k8"
+		(property "Value" "15.4k"
 			(at 417.83 514.5461 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82129,7 +82129,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RC0603FR-071K8L"
+		(property "Mouser Part Number" "603-RC0603FR-0715K4L"
 			(at 417.83 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -82140,7 +82140,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "311-1.80KHRCT-ND"
+		(property "DigiKey Part Number" "311-15.4KHRCT-ND"
 			(at 417.83 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -82151,7 +82151,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-071K8L"
+		(property "PN" "RC0603FR-0715K4L"
 			(at 417.83 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -82162,7 +82162,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4177"
+		(property "LCSC" "C22804"
 			(at 417.83 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -82459,7 +82459,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "180pF 50V"
+		(property "Value" "220pF"
 			(at 618.109 269.1821 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82503,7 +82503,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-C0603C181J5G"
+		(property "Mouser Part Number" "80-C0603C221J5G"
 			(at 621.03 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -82514,7 +82514,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "399-C0603C181J5GACTUCT-ND"
+		(property "DigiKey Part Number" "399-C0603C221J5GACTUCT-ND"
 			(at 621.03 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -82525,7 +82525,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C181J5GACTU"
+		(property "PN" "C0603C221J5GACTU"
 			(at 621.03 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -82536,7 +82536,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107041"
+		(property "LCSC" "C106210"
 			(at 621.03 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -84158,7 +84158,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 613.41 294.4439 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84201,7 +84201,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 613.41 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -84212,7 +84212,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 613.41 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -84223,7 +84223,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 613.41 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -84234,7 +84234,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 613.41 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -84281,7 +84281,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 226.314 320.802 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84529,7 +84529,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 522.224 358.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84655,7 +84655,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 767.08 270.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85163,7 +85163,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 110.49 491.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86195,7 +86195,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF"
 			(at 109.22 497.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86342,7 +86342,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 39.37 453.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86992,7 +86992,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 161.544 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88073,7 +88073,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500R"
+		(property "Value" "470R"
 			(at 469.138 312.3621 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88117,7 +88117,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERA-3AEB4990V"
+		(property "Mouser Part Number" "667-ERA-3AEB471V"
 			(at 467.36 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -88128,7 +88128,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P499DBCT-ND"
+		(property "DigiKey Part Number" "P470DBCT-ND"
 			(at 467.36 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -88139,7 +88139,7 @@
 				)
 			)
 		)
-		(property "PN" "ERA-3AEB4990V"
+		(property "PN" "ERA-3AEB471V"
 			(at 467.36 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -88150,7 +88150,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C861432"
+		(property "LCSC" "C705857"
 			(at 467.36 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -88604,7 +88604,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 631.19 443.0339 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88929,7 +88929,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 623.824 366.014 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89211,7 +89211,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500R"
+		(property "Value" "470R"
 			(at 469.138 303.4721 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89255,7 +89255,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERA-3AEB4990V"
+		(property "Mouser Part Number" "667-ERA-3AEB471V"
 			(at 467.36 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -89266,7 +89266,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P499DBCT-ND"
+		(property "DigiKey Part Number" "P470DBCT-ND"
 			(at 467.36 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -89277,7 +89277,7 @@
 				)
 			)
 		)
-		(property "PN" "ERA-3AEB4990V"
+		(property "PN" "ERA-3AEB471V"
 			(at 467.36 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -89288,7 +89288,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C861432"
+		(property "LCSC" "C705857"
 			(at 467.36 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -90097,7 +90097,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2n 25V"
+		(property "Value" "2.2nF X7R"
 			(at 70.104 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90300,7 +90300,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 127 492.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90524,7 +90524,7 @@
 				)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "10uF"
 			(at 593.09 282.067 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90650,7 +90650,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k1"
+		(property "Value" "1k"
 			(at 593.852 513.0221 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90694,7 +90694,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD071K1L"
+		(property "Mouser Part Number" "667-ERJ-3EKF1001V"
 			(at 595.63 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -90705,7 +90705,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1561CT-ND"
+		(property "DigiKey Part Number" "P1.00KHCT-ND"
 			(at 595.63 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -90716,7 +90716,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD071K1L"
+		(property "PN" "ERJ-3EKF1001V"
 			(at 595.63 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -90727,7 +90727,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C705736"
+		(property "LCSC" "C21190"
 			(at 595.63 511.81 0)
 			(hide yes)
 			(show_name no)
@@ -91038,7 +91038,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 176.784 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91164,7 +91164,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100pF 50V"
+		(property "Value" "100pF"
 			(at 624.84 331.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91289,7 +91289,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 379.7991 297.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92546,7 +92546,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 494.03 287.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93312,7 +93312,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "0.1uF"
 			(at 75.184 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93561,7 +93561,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 86.614 334.772 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94300,7 +94300,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 526.034 541.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94728,7 +94728,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 613.664 366.014 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95704,7 +95704,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 447.04 318.7009 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96334,7 +96334,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2n 25V"
+		(property "Value" "2.2nF X7R"
 			(at 70.104 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96537,7 +96537,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 632.714 541.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96899,7 +96899,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 349.504 164.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97183,7 +97183,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 622.554 541.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97954,7 +97954,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 605.79 518.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98123,7 +98123,7 @@
 				)
 			)
 		)
-		(property "PN" "BMC-Q1JY0500H"
+		(property "PN" "BLM18AG601SN1D"
 			(at 524.51 364.49 90)
 			(hide yes)
 			(show_name no)
@@ -98145,7 +98145,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-BMC-Q1JY0500H"
+		(property "Mouser Part Number" "81-BLM11A601S"
 			(at 524.51 364.49 0)
 			(hide yes)
 			(show_name no)
@@ -98156,7 +98156,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5257-1-ND"
+		(property "DigiKey Part Number" "490-1014-1-ND"
 			(at 524.51 364.49 0)
 			(hide yes)
 			(show_name no)
@@ -98484,7 +98484,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 640.08 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99888,7 +99888,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22uF 25V"
 			(at 219.964 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99899,7 +99899,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 217.17 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -99932,7 +99932,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM219R61C226ME1K"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 217.17 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -99943,7 +99943,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-9952-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 217.17 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -99954,7 +99954,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM219R61C226ME15L"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 217.17 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -99965,7 +99965,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 217.17 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -100013,7 +100013,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "10R"
 			(at 102.87 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101200,7 +101200,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 367.03 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -101244,7 +101244,7 @@
 				)
 			)
 		)
-		(property "PN" "BMC-Q1JY0500H"
+		(property "PN" "BLM18AG601SN1D"
 			(at 367.03 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -101255,7 +101255,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-BMC-Q1JY0500H"
+		(property "Mouser Part Number" "81-BLM11A601S"
 			(at 367.03 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -101266,7 +101266,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5257-1-ND"
+		(property "DigiKey Part Number" "490-1014-1-ND"
 			(at 367.03 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -102023,7 +102023,7 @@
 				)
 			)
 		)
-		(property "PN" "BMC-Q1JY0500H"
+		(property "PN" "BLM18AG601SN1D"
 			(at 541.02 354.33 90)
 			(hide yes)
 			(show_name no)
@@ -102045,7 +102045,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-BMC-Q1JY0500H"
+		(property "Mouser Part Number" "81-BLM11A601S"
 			(at 541.02 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -102056,7 +102056,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5257-1-ND"
+		(property "DigiKey Part Number" "490-1014-1-ND"
 			(at 541.02 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -102105,7 +102105,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2.2nF 50V"
+		(property "Value" "2.2nF C0G"
 			(at 605.79 441.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102362,7 +102362,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 144.78 454.5909 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104045,7 +104045,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RC0603FR-07470RL"
+		(property "Mouser Part Number" "667-ERA-3AEB471V"
 			(at 118.11 468.63 0)
 			(hide yes)
 			(show_name no)
@@ -104056,7 +104056,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "311-470HRCT-ND"
+		(property "DigiKey Part Number" "P470DBCT-ND"
 			(at 118.11 468.63 0)
 			(hide yes)
 			(show_name no)
@@ -104067,7 +104067,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07470RL"
+		(property "PN" "ERA-3AEB471V"
 			(at 118.11 468.63 0)
 			(hide yes)
 			(show_name no)
@@ -104078,7 +104078,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23179"
+		(property "LCSC" "C705857"
 			(at 118.11 468.63 0)
 			(hide yes)
 			(show_name no)
@@ -104246,7 +104246,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 736.854 332.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104526,7 +104526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 93.98 452.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105466,7 +105466,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 631.19 478.5939 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105670,7 +105670,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100pF 50V"
+		(property "Value" "100pF"
 			(at 624.84 283.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106137,7 +106137,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF 50V"
+		(property "Value" "10nF C0G"
 			(at 550.291 252.7879 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106388,7 +106388,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 405.13 326.4591 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107682,7 +107682,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 603.25 261.4239 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107725,7 +107725,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 603.25 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -107736,7 +107736,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 603.25 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -107747,7 +107747,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 603.25 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -107758,7 +107758,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 603.25 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -108310,7 +108310,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 628.65 246.1839 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108353,7 +108353,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 628.65 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -108364,7 +108364,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 628.65 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -108375,7 +108375,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 628.65 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -108386,7 +108386,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 628.65 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -108434,7 +108434,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 54.864 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108760,7 +108760,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 696.214 250.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108885,7 +108885,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 603.25 309.6839 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108928,7 +108928,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 603.25 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -108939,7 +108939,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 603.25 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -108950,7 +108950,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 603.25 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -108961,7 +108961,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 603.25 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -109331,7 +109331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 191.77 304.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -110086,7 +110086,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF 50V"
+		(property "Value" "10nF C0G"
 			(at 550.291 301.0479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -110668,7 +110668,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "0.1uF"
 			(at 92.71 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111139,7 +111139,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF 50V"
+		(property "Value" "10nF C0G"
 			(at 638.81 491.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111264,7 +111264,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22uF"
+		(property "Value" "0.22uF C0G"
 			(at 551.18 441.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111535,7 +111535,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 419.1 308.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111961,7 +111961,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 5%"
 			(at 543.5021 258.699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -112565,7 +112565,7 @@
 				)
 			)
 		)
-		(property "Value" "330R"
+		(property "Value" "220R"
 			(at 430.53 495.1039 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -112608,7 +112608,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RC0603FR-07330RL"
+		(property "Mouser Part Number" "667-ERJ-3EKF2200V"
 			(at 430.53 497.84 0)
 			(hide yes)
 			(show_name no)
@@ -112619,7 +112619,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "311-330HRCT-ND"
+		(property "DigiKey Part Number" "P220HCT-ND"
 			(at 430.53 497.84 0)
 			(hide yes)
 			(show_name no)
@@ -112630,7 +112630,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07330RL"
+		(property "PN" "ERJ-3EKF2200V"
 			(at 430.53 497.84 0)
 			(hide yes)
 			(show_name no)
@@ -112641,7 +112641,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23138"
+		(property "LCSC" "C22962"
 			(at 430.53 497.84 0)
 			(hide yes)
 			(show_name no)
@@ -112814,7 +112814,7 @@
 				)
 			)
 		)
-		(property "Value" "49R9 0.1%"
+		(property "Value" "49.9R 0.1%"
 			(at 556.26 448.1139 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113140,7 +113140,7 @@
 				)
 			)
 		)
-		(property "Value" "50R"
+		(property "Value" "49.9R 0.1%"
 			(at 225.806 487.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113676,7 +113676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 20.32 345.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113823,7 +113823,7 @@
 				)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "4.02k"
 			(at 613.41 261.4239 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113866,7 +113866,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT0603BRD075K1L"
+		(property "Mouser Part Number" "667-ERA-3AEB4021V"
 			(at 613.41 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -113877,7 +113877,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG1696CT-ND"
+		(property "DigiKey Part Number" "P4.02KDBCT-ND"
 			(at 613.41 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -113888,7 +113888,7 @@
 				)
 			)
 		)
-		(property "PN" "RT0603BRD075K1L"
+		(property "PN" "ERA-3AEB4021V"
 			(at 613.41 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -113899,7 +113899,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C122969"
+		(property "LCSC" "C491130"
 			(at 613.41 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -114840,7 +114840,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 747.014 332.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115369,7 +115369,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22uF 25V"
 			(at 235.204 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115380,7 +115380,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 232.41 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -115413,7 +115413,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM219R61C226ME1K"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 232.41 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -115424,7 +115424,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-9952-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 232.41 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -115435,7 +115435,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM219R61C226ME15L"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 232.41 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -115446,7 +115446,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 232.41 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -115494,7 +115494,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 693.674 332.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115698,7 +115698,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 588.391 298.5079 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -115901,7 +115901,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22uF"
+		(property "Value" "0.22uF C0G"
 			(at 551.18 476.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116025,7 +116025,7 @@
 				)
 			)
 		)
-		(property "Value" "33"
+		(property "Value" "47R"
 			(at 289.56 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116068,7 +116068,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF33R0V"
+		(property "Mouser Part Number" "603-RC0603FR-0747RL"
 			(at 289.56 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -116079,7 +116079,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P33.0HCT-ND"
+		(property "DigiKey Part Number" "311-47.0HRCT-ND"
 			(at 289.56 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -116090,7 +116090,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF33R0V"
+		(property "PN" "RC0603FR-0747RL"
 			(at 289.56 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -116101,7 +116101,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23140"
+		(property "LCSC" "C23182"
 			(at 289.56 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -116149,7 +116149,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 110.49 453.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116296,7 +116296,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 424.18 454.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116499,7 +116499,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF 50V"
+		(property "Value" "10nF C0G"
 			(at 638.81 455.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117872,7 +117872,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2.2nF 50V"
+		(property "Value" "2.2nF C0G"
 			(at 604.52 477.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -117997,7 +117997,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22uF"
+		(property "Value" "0.22uF C0G"
 			(at 551.18 494.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118121,7 +118121,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "2.2k"
 			(at 214.884 315.722 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118245,7 +118245,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 5%"
 			(at 543.5021 306.959 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118619,7 +118619,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22uF 25V"
 			(at 250.444 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118630,7 +118630,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 247.65 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -118663,7 +118663,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM219R61C226ME1K"
+		(property "Mouser Part Number" "963-TMK316BBJ226ML-T"
 			(at 247.65 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -118674,7 +118674,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-9952-1-ND"
+		(property "DigiKey Part Number" "587-3246-1-ND"
 			(at 247.65 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -118685,7 +118685,7 @@
 				)
 			)
 		)
-		(property "PN" "GRM219R61C226ME15L"
+		(property "PN" "TMK316BBJ226ML-T"
 			(at 247.65 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -118696,7 +118696,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 247.65 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -118914,7 +118914,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 339.09 422.91 0)
 			(hide yes)
 			(show_name no)
@@ -118958,7 +118958,7 @@
 				)
 			)
 		)
-		(property "PN" "BMC-Q1JY0500H"
+		(property "PN" "BLM18AG601SN1D"
 			(at 339.09 422.91 0)
 			(hide yes)
 			(show_name no)
@@ -118969,7 +118969,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-BMC-Q1JY0500H"
+		(property "Mouser Part Number" "81-BLM11A601S"
 			(at 339.09 422.91 0)
 			(hide yes)
 			(show_name no)
@@ -118980,7 +118980,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "490-5257-1-ND"
+		(property "DigiKey Part Number" "490-1014-1-ND"
 			(at 339.09 422.91 0)
 			(hide yes)
 			(show_name no)
@@ -119262,7 +119262,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF"
 			(at 36.83 346.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -119486,7 +119486,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 395.732 473.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -119982,7 +119982,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2nF"
+		(property "Value" "2.2nF C0G"
 			(at 136.271 463.4921 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -120129,7 +120129,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 223.774 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -120672,7 +120672,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF"
 			(at 249.682 483.362 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -120796,7 +120796,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 482.854 541.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -121432,7 +121432,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 436.118 492.76 90)
 			(hide yes)
 			(show_name no)
@@ -121465,7 +121465,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-RT1206BRD07100RL"
+		(property "Mouser Part Number" "71-TNPW0603100RBEEA"
 			(at 434.34 492.76 0)
 			(hide yes)
 			(show_name no)
@@ -121476,7 +121476,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "YAG2004CT-ND"
+		(property "DigiKey Part Number" "TNP100AACT-ND"
 			(at 434.34 492.76 0)
 			(hide yes)
 			(show_name no)
@@ -121487,7 +121487,7 @@
 				)
 			)
 		)
-		(property "PN" "RT1206BRD07100RL"
+		(property "PN" "TNPW0603100RBEEA"
 			(at 434.34 492.76 0)
 			(hide yes)
 			(show_name no)
@@ -121498,7 +121498,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C728670"
+		(property "LCSC" "C122970"
 			(at 434.34 492.76 0)
 			(hide yes)
 			(show_name no)
@@ -121949,7 +121949,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF C0G"
 			(at 382.27 464.8891 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122199,7 +122199,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "180pF 50V"
+		(property "Value" "220pF"
 			(at 618.109 317.4421 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122243,7 +122243,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-C0603C181J5G"
+		(property "Mouser Part Number" "80-C0603C221J5G"
 			(at 621.03 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -122254,7 +122254,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "399-C0603C181J5GACTUCT-ND"
+		(property "DigiKey Part Number" "399-C0603C221J5GACTUCT-ND"
 			(at 621.03 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -122265,7 +122265,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C181J5GACTU"
+		(property "PN" "C0603C221J5GACTU"
 			(at 621.03 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -122276,7 +122276,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107041"
+		(property "LCSC" "C106210"
 			(at 621.03 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -122528,7 +122528,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 5%"
 			(at 543.5021 269.621 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122653,7 +122653,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF 50V"
+		(property "Value" "10nF C0G"
 			(at 550.291 275.5321 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122778,7 +122778,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u 25V"
+		(property "Value" "22uF 25V"
 			(at 176.784 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
