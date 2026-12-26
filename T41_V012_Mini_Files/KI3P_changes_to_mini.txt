@@ -5,5 +5,8 @@ T41-Main+RF-board-V012
 * Replaced 3-output Si5351 with 8-output chip.
 * Added auto-cal switch back in -- needed for calibration.
 * Avoid the need for the Teensy audio hat by implementing it on the main board.
-TODO:
 * Use SMPS.
+* Add something like a INA236 to monitor the rail currents and mosfets on each of subsections to power them on individually so we can isolate faulty sections.
+TODO:
+* Use differential protocols for digital signals between boards.
+* Add power measurement taps on various lines to monitor power for troubleshooting.
