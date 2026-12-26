@@ -3,6 +3,8 @@
     "3dviewports": [],
     "design_settings": {
       "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
         "apply_defaults_to_fp_fields": false,
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
@@ -48,7 +50,23 @@
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -77,6 +95,7 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
@@ -95,6 +114,7 @@
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
@@ -114,9 +134,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -124,9 +147,9 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.127,
+        "min_clearance": 0.15,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.254,
         "min_hole_to_hole": 0.25,
@@ -136,10 +159,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.15,
-        "min_track_width": 0.127,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.25,
+        "min_via_diameter": 0.45,
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
         "solder_mask_to_copper_clearance": 0.0,
@@ -158,6 +181,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -169,6 +193,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -180,6 +205,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -500,7 +526,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -511,15 +537,53 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Load power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RF 50 ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.293,
+        "tuning_profile": "",
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -532,8 +596,8 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 1.0,
         "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
         "wire_width": 6
       }
     ],
@@ -546,6 +610,106 @@
       {
         "netclass": "Thick 1mm",
         "pattern": "+12V"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "/RX_in"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U35-RF2)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U10-IN)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U10-OUT)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U13-1A)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U11-1A)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U11-2A)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(C86-Pad1)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U17-RF1)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U17-RF2)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U17-RFC)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U22-RF2)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U22-RF1)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U7-RFC)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U7-RF1)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U7-RF2)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(J10-Pin_1)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(C58-Pad2)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U14-IN)"
+      },
+      {
+        "netclass": "RF 50 ohm",
+        "pattern": "Net-(U14-OUT)"
+      },
+      {
+        "netclass": "Load power",
+        "pattern": "LOAD*"
+      },
+      {
+        "netclass": "Thick 1mm",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Thick 1mm",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "Thick 1mm",
+        "pattern": "/12V_PROT"
+      },
+      {
+        "netclass": "Thick 1mm",
+        "pattern": "Net-(U29-Vbus)"
       }
     ]
   },
