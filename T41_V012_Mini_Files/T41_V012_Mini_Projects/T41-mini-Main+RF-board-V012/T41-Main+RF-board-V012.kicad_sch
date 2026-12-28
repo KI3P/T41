@@ -48811,7 +48811,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 544.83 450.85 0)
 			(hide yes)
 			(show_name no)
@@ -52236,7 +52236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 35.56 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -52810,7 +52810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 472.44 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -54907,7 +54907,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 434.34 466.09 0)
 			(hide yes)
 			(show_name no)
@@ -56262,7 +56262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 39.37 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -57931,7 +57931,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 359.41 461.01 0)
 			(hide yes)
 			(show_name no)
@@ -60095,7 +60095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 389.89 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -60574,7 +60574,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 544.83 469.9 0)
 			(hide yes)
 			(show_name no)
@@ -62940,7 +62940,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 553.72 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -64145,7 +64145,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 228.6 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -69220,7 +69220,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 494.03 402.59 0)
 			(hide yes)
 			(show_name no)
@@ -72077,7 +72077,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 544.83 486.41 0)
 			(hide yes)
 			(show_name no)
@@ -72199,7 +72199,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 233.68 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -72812,7 +72812,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 416.56 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -78686,7 +78686,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 544.83 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -80532,7 +80532,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 651.51 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -81003,7 +81003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 287.02 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -82512,7 +82512,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 554.99 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -83391,7 +83391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 641.35 445.77 0)
 			(hide yes)
 			(show_name no)
@@ -84258,7 +84258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 640.08 481.33 0)
 			(hide yes)
 			(show_name no)
@@ -86364,7 +86364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 491.49 397.51 0)
 			(hide yes)
 			(show_name no)
@@ -87225,7 +87225,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 412.75 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -89431,7 +89431,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 34.29 364.49 0)
 			(hide yes)
 			(show_name no)
@@ -90040,7 +90040,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 425.45 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -90846,7 +90846,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 298.45 461.01 0)
 			(hide yes)
 			(show_name no)
@@ -92719,7 +92719,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 651.51 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -93169,7 +93169,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 421.64 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -96854,7 +96854,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 485.14 377.19 0)
 			(hide yes)
 			(show_name no)
@@ -101932,7 +101932,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 429.26 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -105192,7 +105192,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 473.71 473.71 0)
 			(hide yes)
 			(show_name no)
@@ -108174,7 +108174,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 473.71 407.67 0)
 			(hide yes)
 			(show_name no)
@@ -109502,7 +109502,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 491.49 382.27 0)
 			(hide yes)
 			(show_name no)
@@ -110077,7 +110077,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 589.28 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -110648,7 +110648,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 463.55 468.63 0)
 			(hide yes)
 			(show_name no)
@@ -111247,7 +111247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 590.55 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -112457,7 +112457,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 473.71 453.39 0)
 			(hide yes)
 			(show_name no)
@@ -118872,7 +118872,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 408.94 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -122036,7 +122036,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "T41_Library:Pin_D1.0mm_SmallPad"
 			(at 40.64 384.81 0)
 			(hide yes)
 			(show_name no)
