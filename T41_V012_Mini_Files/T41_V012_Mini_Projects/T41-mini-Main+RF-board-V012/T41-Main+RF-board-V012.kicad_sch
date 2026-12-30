@@ -55227,7 +55227,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "10k"
 			(at 95.25 336.042 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55270,7 +55270,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF2201V"
+		(property "Mouser Part Number" "603-RC0603FR-0710KL"
 			(at 92.71 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -55281,7 +55281,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P2.20KHCT-ND"
+		(property "DigiKey Part Number" "311-10.0KHRCT-ND"
 			(at 92.71 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -55292,7 +55292,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF2201V"
+		(property "PN" "RC0603FR-0710KL"
 			(at 92.71 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -55303,7 +55303,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25804"
 			(at 92.71 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -61405,7 +61405,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "47R"
 			(at 191.77 330.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61448,7 +61448,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF2200V"
+		(property "Mouser Part Number" "603-RC0603FR-0747RL"
 			(at 191.77 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -61459,7 +61459,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P220HCT-ND"
+		(property "DigiKey Part Number" "311-47.0HRCT-ND"
 			(at 191.77 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -61470,7 +61470,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF2200V"
+		(property "PN" "RC0603FR-0747RL"
 			(at 191.77 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -61481,7 +61481,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22962"
+		(property "LCSC" "C23182"
 			(at 191.77 330.2 0)
 			(hide yes)
 			(show_name no)
@@ -81473,7 +81473,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "47R"
 			(at 111.76 342.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81516,7 +81516,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF2200V"
+		(property "Mouser Part Number" "603-RC0603FR-0747RL"
 			(at 111.76 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -81527,7 +81527,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P220HCT-ND"
+		(property "DigiKey Part Number" "311-47.0HRCT-ND"
 			(at 111.76 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -81538,7 +81538,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF2200V"
+		(property "PN" "RC0603FR-0747RL"
 			(at 111.76 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -81549,7 +81549,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22962"
+		(property "LCSC" "C23182"
 			(at 111.76 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -93528,7 +93528,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "47R"
 			(at 191.77 327.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93571,7 +93571,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF2200V"
+		(property "Mouser Part Number" "603-RC0603FR-0747RL"
 			(at 191.77 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -93582,7 +93582,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P220HCT-ND"
+		(property "DigiKey Part Number" "311-47.0HRCT-ND"
 			(at 191.77 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -93593,7 +93593,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF2200V"
+		(property "PN" "RC0603FR-0747RL"
 			(at 191.77 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -93604,7 +93604,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22962"
+		(property "LCSC" "C23182"
 			(at 191.77 327.66 0)
 			(hide yes)
 			(show_name no)
@@ -94419,7 +94419,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "10k"
 			(at 86.614 334.772 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94462,7 +94462,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF2201V"
+		(property "Mouser Part Number" "603-RC0603FR-0710KL"
 			(at 88.9 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -94473,7 +94473,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P2.20KHCT-ND"
+		(property "DigiKey Part Number" "311-10.0KHRCT-ND"
 			(at 88.9 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -94484,7 +94484,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF2201V"
+		(property "PN" "RC0603FR-0710KL"
 			(at 88.9 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -94495,7 +94495,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25804"
 			(at 88.9 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -107070,7 +107070,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "47R"
 			(at 111.76 345.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -107113,7 +107113,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "667-ERJ-3EKF2200V"
+		(property "Mouser Part Number" "603-RC0603FR-0747RL"
 			(at 111.76 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -107124,7 +107124,7 @@
 				)
 			)
 		)
-		(property "DigiKey Part Number" "P220HCT-ND"
+		(property "DigiKey Part Number" "311-47.0HRCT-ND"
 			(at 111.76 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -107135,7 +107135,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3EKF2200V"
+		(property "PN" "RC0603FR-0747RL"
 			(at 111.76 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -107146,7 +107146,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22962"
+		(property "LCSC" "C23182"
 			(at 111.76 345.44 0)
 			(hide yes)
 			(show_name no)
